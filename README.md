@@ -185,3 +185,6 @@ npm run mission -- evidence X6 <red-run-url> <green-run-url>
 X5 est vérifié localement par Mission Control avec Docker et ne demande pas d'URL.
 
 Les briefs détaillés restent disponibles dans `SYSTEME_MISSION_NE_PAS_MODIFIER/incidents_bonus/`.
+## AI Usage Disclosure
+
+AI assistance on this project was minor: mostly to understand how the project is structured. The tasks themselves were done entirely without AI — no AI thinking or writing assistance.
